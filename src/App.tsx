@@ -1,4 +1,5 @@
 import './App.css'
+import { ContactForm } from './features/contact/components/ContactForm'
 
 function App() {
   return (
@@ -119,12 +120,7 @@ function App() {
             Our team is ready to help with time-sensitive assessments and
             coordinated specialist support.
           </p>
-          <a
-            href="mailto:appointments@neurovisioncare.com"
-            className="btn btn-primary"
-          >
-            Contact Clinical Team
-          </a>
+          <ContactForm />
           <small>
             This service supports clinical workflows and does not replace direct
             medical diagnosis by a licensed physician.

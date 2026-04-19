@@ -222,6 +222,82 @@
   color: var(--on-background);
 }
 
+.contact-wrapper {
+  background: var(--surface-container-lowest);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.contact-fields {
+  display: grid;
+  gap: 0.38rem;
+}
+
+.contact-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--on-background);
+}
+
+.contact-input {
+  border: 1px solid color-mix(in srgb, var(--outline-variant) 15%, transparent);
+  border-radius: var(--radius-md);
+  padding: 0.68rem 0.76rem;
+  background: var(--surface-container-low);
+  color: var(--on-background);
+  font: inherit;
+}
+
+.contact-input:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--primary) 20%, transparent);
+  outline-offset: 1px;
+  background: var(--surface-container-lowest);
+}
+
+.contact-textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact-input.has-error {
+  border-color: color-mix(in srgb, var(--error) 30%, transparent);
+  background: color-mix(in srgb, var(--error-container) 22%, var(--surface-container-lowest));
+}
+
+.field-error {
+  font-size: 0.84rem;
+  color: var(--error);
+  margin-top: -0.1rem;
+}
+
+.contact-actions {
+  margin-top: 0.4rem;
+}
+
+.contact-feedback {
+  border-radius: var(--radius-md);
+  padding: 0.8rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.contact-feedback.success {
+  background: color-mix(in srgb, var(--surface-container-high) 70%, var(--surface-container-lowest));
+}
+
+.contact-feedback.error {
+  background: color-mix(in srgb, var(--error-container) 22%, var(--surface-container-lowest));
+}
+
+.contact-feedback a {
+  color: var(--primary);
+}
+
 @media (max-width: 900px) {
   .hero-grid,
   .grid,
